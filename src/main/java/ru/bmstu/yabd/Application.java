@@ -1,0 +1,12 @@
+package ru.bmstu.yabd;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+// TODO 17: Добавьте @EnableKafkaStreams
+
+@SpringBootApplication
+public class Application {
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+}
